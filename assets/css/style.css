@@ -529,3 +529,8 @@ table.prices{width:100%;border-collapse:collapse;font-size:1rem}
 .contact-bar.is-hidden{transform:translateY(110%)}
 @media (max-width:999px){body{padding-bottom:76px}.header-in>.btn-primary.btn-sm{display:none}}
 @media (min-width:1000px){.contact-bar{display:none}.hdr-write{display:inline-flex}}
+.prose h3{font-size:1.18rem;margin:1.5em 0 .5em}
+.prose .updated{font-size:.9rem;color:var(--muted,#6b6b6b);margin-bottom:1.2em}
+.prose .sources{margin-top:2em;padding-top:1.2em;border-top:1px solid var(--line);font-size:.92rem}
+.prose .sources h2{font-size:1.15rem;margin-top:0}
+.prose .sources li{margin-bottom:.35em;overflow-wrap:anywhere}
