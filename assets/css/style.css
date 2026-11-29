@@ -521,3 +521,11 @@ table.prices{width:100%;border-collapse:collapse;font-size:1rem}
 .review blockquote p{margin:0;color:var(--ink-2);line-height:1.6}
 .review .who{margin:auto 0 0;font-weight:600;font-size:.9rem;color:var(--ink)}
 .reviews-more{text-align:center;margin:26px 0 0}
+/* Kontakt zawsze pod ręką */
+.hdr-write{display:none}
+.contact-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(248,245,239,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transition:transform .25s var(--ease)}
+.contact-bar .btn{flex:1;min-height:48px;justify-content:center;gap:8px}
+.contact-bar svg{width:18px;height:18px;flex:none}
+.contact-bar.is-hidden{transform:translateY(110%)}
+@media (max-width:999px){body{padding-bottom:76px}.header-in>.btn-primary.btn-sm{display:none}}
+@media (min-width:1000px){.contact-bar{display:none}.hdr-write{display:inline-flex}}
