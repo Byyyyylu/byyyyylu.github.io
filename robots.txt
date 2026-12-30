@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /dziekujemy
 
 Sitemap: https://biurobil.pl/sitemap.xml

@@ -534,3 +534,19 @@ table.prices{width:100%;border-collapse:collapse;font-size:1rem}
 .prose .sources{margin-top:2em;padding-top:1.2em;border-top:1px solid var(--line);font-size:.92rem}
 .prose .sources h2{font-size:1.15rem;margin-top:0}
 .prose .sources li{margin-bottom:.35em;overflow-wrap:anywhere}
+/* Zmiana biura: protokół do druku i wzór wiadomości */
+.prices.proto th,.prices.proto td{font-size:1rem}
+.prices.proto thead th{font-size:.75rem}
+.kratka{display:inline-block;width:20px;height:20px;border:1.5px solid var(--green);border-radius:5px;vertical-align:middle}
+.wzor{margin:1.2em 0;padding:20px 24px;background:var(--sage);border-radius:var(--leaf-sm)}
+.wzor p{margin:0}
+.tylko-druk{display:none}
+@media print{
+  .druk-protokol .topbar,.druk-protokol .site-header,.druk-protokol .site-footer,.druk-protokol .contact-bar,.druk-protokol .skip,.druk-protokol main>*:not(.tight-top),.druk-protokol .side-card,.druk-protokol .prose>*:not(#protokol){display:none!important}
+  .druk-protokol{background:#fff;padding:0}
+  .druk-protokol .tight-top{padding:0}
+  .druk-protokol .table-wrap{box-shadow:none;border-radius:0}
+  .druk-protokol .tylko-druk{display:block;margin:0 0 1.4em}
+  .druk-protokol .proto-h{font-family:var(--serif);font-size:1.5rem}
+  .druk-protokol .proto-podpis{display:flex;justify-content:space-between;margin-top:3.5em}
+}
